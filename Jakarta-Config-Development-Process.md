@@ -1,5 +1,5 @@
 # Jakarta Config Development
-This page contains the information on how Jakarta Config are development, how the decision are made etc.
+This page contains the information on how Jakarta Config operates, how the decision are made etc.
 ## Decision making process
 When the spec group can't reach an agreement regarding technical issues during calls, PR discussion, etc, it is necessary to start a formal voting. Below documents how the Voting or Ballot should be conducted.
 1. Voting is initiated and finished by a project lead
