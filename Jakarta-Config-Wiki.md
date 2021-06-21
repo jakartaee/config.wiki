@@ -1,4 +1,3 @@
-Welcome to the config wiki!
 # Jakarta Config Development
 This page contains the information on how Jakarta Config are development, how the decision are made etc.
 ## Decision making process
