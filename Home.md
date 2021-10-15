@@ -14,7 +14,7 @@ When the spec group can't reach an agreement regarding technical issues during c
 * We will have weekly meetings on Thursdays at 15:00 CEST. 
 * Meetings frequency can be changed in future. 
 * Meeting minutes are [here.](https://docs.google.com/document/d/12_HdTKjkO_pxfeFsjtGXCsR-EaG42fblJNagvsSMyeE/edit#heading=h.9d84otfo5ary)
-* Mailing list is a preferred way of communication
+* [Mailing list](https://accounts.eclipse.org/mailing-list/config-dev) is a preferred way of communication
 * Everything must be recorded and published to the mailing list
 * We will use GitHub for issues, PRs and discussions around it
 * Information about new discussions on GitHub must be published to the mailing list
